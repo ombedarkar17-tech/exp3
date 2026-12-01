@@ -1,5 +1,5 @@
 class person:
-    dept = "comp"
+    dept = "gicomp"
 
     def __init__(self,name,age):
 
