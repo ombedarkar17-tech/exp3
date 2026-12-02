@@ -17,6 +17,6 @@ class Dog(Animal):
         return self.numberOfLegs
         
 
-c1 = Dog("Max", 4)
+c1 = Dog("alex", 4)
 print("Dog Name:", c1.getName())
 print("Number of Legs:", c1.getNumberOfLegs())
