@@ -1,4 +1,4 @@
-"""""""""
+"""
 import csv
 from pathlib import Path
 
@@ -8,7 +8,7 @@ with open(file_path, mode="r", newline="", encoding="utf-8") as csvfile:
     data = csv.reader(csvfile, delimiter=",")
     for row in data:
         print(row)
-"""""""""""""""""
+"""
 
 
 import mysql.connector
