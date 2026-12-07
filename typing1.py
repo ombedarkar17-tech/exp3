@@ -1,16 +1,16 @@
-from pydantic import BaseModel
+from pydantic import BaseModel , EmailStr
 from typing import Optional
 
 class user(BaseModel):
     age : int
-    #email : EmailStr
+    email : EmailStr
     is_active : bool = True
     nickname : Optional[str] = None
 
 
 user_data = {
     "age": 25,
-    #email": "omexample.com"
+    'email': 'om@example.com',
     "is_active": True,
 
 }
