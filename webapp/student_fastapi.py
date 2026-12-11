@@ -44,4 +44,4 @@ async def delete_student(roll_no: int):
         if s.roll_no == roll_no:
             students.remove(s)
             return {"message": "Student deleted"}
-    return {"error": "Student not found"}
+    return {"error": "Student not found"} 
